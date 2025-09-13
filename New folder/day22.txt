@@ -1,0 +1,8 @@
+day 22
+valid palindrome
+reference
+reverse words in a string
+maximum occuring character
+remove all occurrence of a substring
+day 24
+hw segmented sieve       
